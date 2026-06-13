@@ -1,0 +1,22 @@
+Al enviar un reporte mediante la ruta POST, a http://localhost:3000/reportes la información se guarda en el Json de reportes del servidor. Al enviar los datos, el sistema devuelve una respuesta como la siguiente:
+{
+"mensaje": "Reporte registrado",
+"reporte": {
+"id": 2,
+"tipo": "Infraestructura",
+"descripcion": "Daño en alumbrado público"
+}
+}
+Cuando se consulta la ruta GET, http://localhost:3000/reportes el servidor muestra la lista completa de reportes registrados hasta ese momento. En la prueba realizada se obtuvo la siguiente respuesta:
+[
+{
+"id": 1,
+"tipo": "Infraestructura",
+"descripcion": "Daño en alumbrado público"
+},
+{
+"id": 2,
+"tipo": "Infraestructura",
+"descripcion": "Daño en alumbrado público"
+}
+]

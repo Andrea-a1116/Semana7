@@ -1,0 +1,13 @@
+Ejemplo 1:
+
+{
+"tipo": "Seguridad",
+"descripcion": "Los vecinos reportan falta de iluminación en una calle principal durante las noches."
+}
+
+Ejemplo 2:
+
+{
+"tipo": "Ambiente",
+"descripcion": "Se observa acumulación de basura en un lote cercano al parque del barrio."
+}
